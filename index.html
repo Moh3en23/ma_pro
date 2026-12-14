@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d18"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MA-TEEM PRO">
+<link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"><title>MA-TEEM AI TRADER PRO</title></head>
+<body><header><div class="brand"><div class="logo">M</div><div><b>MA-TEEM</b><small>AI TRADER PRO</small></div></div><span id="status">آماده اتصال</span></header>
+<main>
+<section class="card controls">
+<label>صرافی<select id="exchange"><option value="binance">Binance</option><option value="bybit">Bybit</option><option value="okx">OKX</option></select></label>
+<label>بازار<select id="market"><option value="spot">Spot</option><option value="futures">Futures (فقط تحلیل)</option></select></label>
+<label>تایم‌فریم<select id="tf"><option>1m</option><option>5m</option><option>15m</option><option>30m</option><option selected>1h</option><option>4h</option><option>1d</option><option>1w</option></select></label>
+<button id="refresh" class="primary">به‌روزرسانی نمودار</button></section>
+<section class="card"><div class="between"><div><small>نماد انتخابی</small><h2 id="symbol">BTC/USDT</h2></div><strong id="price">—</strong></div><p id="change" class="muted">—</p><canvas id="chart" height="250"></canvas><div class="legend">● قیمت　 <span class="green">▲ BUY</span>　<span class="red">▼ SELL</span></div></section>
+<section class="card"><div class="between"><h2>تحلیل تکنیکال</h2><span id="signal" class="pill">در انتظار داده</span></div><p id="reason" class="muted">برای دریافت تحلیل، به‌روزرسانی را بزن.</p>
+<div class="stats"><div><small>EMA 20</small><b id="ema20">—</b></div><div><small>EMA 50</small><b id="ema50">—</b></div><div><small>RSI 14</small><b id="rsi">—</b></div><div><small>ATR 14</small><b id="atr">—</b></div><div><small>حد ضرر</small><b id="stop">—</b></div><div><small>هدف ۲R</small><b id="target">—</b></div></div>
+<small class="muted">سیگنال‌ها بر اساس قواعد ساده و داده کندل‌ها هستند؛ تضمین سود یا پیش‌بینی قطعی نیستند.</small></section>
+<section class="card"><div class="between"><h2>اسکنر بازار</h2><button id="scan" class="secondary">اسکن نمادها</button></div><p class="muted">تا ۱۰۰ جفت USDT پرحجم صرافی انتخابی؛ شامل میم‌کوین‌های فهرست‌شده و دارای حجم کافی.</p><input id="search" placeholder="جست‌وجوی نماد مانند DOGE یا PEPE"><div id="markets" class="markets">برای شروع اسکن را بزن.</div></section>
+<section class="card"><div class="between"><h2>حساب آزمایشی</h2><span class="tag">PAPER · فقط مجازی</span></div>
+<div class="stats"><div><small>موجودی مجازی</small><b id="balance">$1,000,000.00</b></div><div><small>سود/زیان تحقق‌یافته</small><b id="pnl">$0.00</b></div><div><small>معامله باز</small><b id="open">نداری</b></div><div><small>تعداد معاملات</small><b id="count">۰</b></div></div>
+<button id="paper" class="primary" disabled>ثبت BUY آزمایشی</button><button id="close" class="secondary" disabled>بستن معامله</button><div id="history" class="history muted">تاریخچه خالی است.</div><button id="reset" class="ghost">بازنشانی حساب آزمایشی</button></section>
+<p class="disclaimer">این نسخه نمونه اولیه است. هیچ سفارش واقعی یا معامله اهرمی اجرا نمی‌شود. Futures فقط برای مشاهده داده عمومی است. شت‌کوین‌ها ممکن است نقدشوندگی کم، اسپرد زیاد و نوسان شدید داشته باشند. دسترسی مستقیم به API صرافی‌ها ممکن است با محدودیت CORS، شبکه یا منطقه روبه‌رو شود.</p>
+</main><nav>◉ داشبورد　　⌁ اسکنر　　▣ معاملات آزمایشی</nav><div id="toast"></div><script src="app.js"></script></body></html>
